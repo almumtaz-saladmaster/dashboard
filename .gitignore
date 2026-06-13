@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+
+# Local env (never commit secrets)
+.env
+.env.*
+!.env.example
+.vercel
